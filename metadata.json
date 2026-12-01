@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Studio",
+  "description": "All-in-one Gemini multimodal AI studio: Chatbot, Vision, Video understanding, Lyria music generation, Veo video generation, Speech-to-Text, TTS, and high-thinking reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
